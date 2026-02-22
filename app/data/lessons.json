@@ -1,0 +1,566 @@
+[
+  {
+    "id": "nuxt-lesson-1",
+    "courseId": "course-nuxt",
+    "title": "Kickoff and Project Setup",
+    "order": 1,
+    "durationMinutes": 24,
+    "summary": "Set up the Nuxt workspace, TypeScript defaults, and a clean project structure.",
+    "resources": [
+      {
+        "title": "Nuxt Documentation",
+        "url": "https://nuxt.com/docs"
+      },
+      {
+        "title": "TypeScript Handbook",
+        "url": "https://www.typescriptlang.org/docs/"
+      }
+    ]
+  },
+  {
+    "id": "nuxt-lesson-2",
+    "courseId": "course-nuxt",
+    "title": "Layouts, Navigation, and Route Patterns",
+    "order": 2,
+    "durationMinutes": 33,
+    "summary": "Build layout shells and route flows for browsing, detail, and learning pages.",
+    "resources": [
+      {
+        "title": "Nuxt Pages and Routing",
+        "url": "https://nuxt.com/docs/guide/directory-structure/pages"
+      }
+    ]
+  },
+  {
+    "id": "nuxt-lesson-3",
+    "courseId": "course-nuxt",
+    "title": "Data Fetching and Rendering States",
+    "order": 3,
+    "durationMinutes": 42,
+    "summary": "Use async data composables to handle loading, empty, and error states clearly.",
+    "resources": [
+      {
+        "title": "Nuxt Data Fetching",
+        "url": "https://nuxt.com/docs/getting-started/data-fetching"
+      }
+    ]
+  },
+  {
+    "id": "nuxt-lesson-4",
+    "courseId": "course-nuxt",
+    "title": "State Management with Pinia",
+    "order": 4,
+    "durationMinutes": 36,
+    "summary": "Model UI and user state with Pinia stores and local persistence.",
+    "resources": [
+      {
+        "title": "Pinia Core Concepts",
+        "url": "https://pinia.vuejs.org/core-concepts/"
+      }
+    ]
+  },
+  {
+    "id": "nuxt-lesson-5",
+    "courseId": "course-nuxt",
+    "title": "Performance and Deployment Checklist",
+    "order": 5,
+    "durationMinutes": 30,
+    "summary": "Audit the app for performance, accessibility, and deployment readiness.",
+    "resources": [
+      {
+        "title": "Nuxt Deployment Guide",
+        "url": "https://nuxt.com/docs/getting-started/deployment"
+      }
+    ]
+  },
+  {
+    "id": "tsarch-lesson-1",
+    "courseId": "course-ts-architecture",
+    "title": "System Design for Product Teams",
+    "order": 1,
+    "durationMinutes": 28,
+    "summary": "Frame architecture decisions around team velocity and operational risk.",
+    "resources": [
+      {
+        "title": "Architecture Decision Records",
+        "url": "https://adr.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "tsarch-lesson-2",
+    "courseId": "course-ts-architecture",
+    "title": "Domain Modules and API Contracts",
+    "order": 2,
+    "durationMinutes": 38,
+    "summary": "Create module boundaries with explicit contracts and typed interfaces.",
+    "resources": [
+      {
+        "title": "TypeScript Utility Types",
+        "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html"
+      }
+    ]
+  },
+  {
+    "id": "tsarch-lesson-3",
+    "courseId": "course-ts-architecture",
+    "title": "Error Handling and Reliability Patterns",
+    "order": 3,
+    "durationMinutes": 35,
+    "summary": "Add fail-safe request handling and clear user-facing fallback behavior.",
+    "resources": [
+      {
+        "title": "RFC for Structured Errors",
+        "url": "https://www.rfc-editor.org/rfc/rfc7807"
+      }
+    ]
+  },
+  {
+    "id": "tsarch-lesson-4",
+    "courseId": "course-ts-architecture",
+    "title": "Testing Across Layers",
+    "order": 4,
+    "durationMinutes": 41,
+    "summary": "Use targeted tests at domain, integration, and end-to-end levels.",
+    "resources": [
+      {
+        "title": "Testing Trophy",
+        "url": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications"
+      }
+    ]
+  },
+  {
+    "id": "tsarch-lesson-5",
+    "courseId": "course-ts-architecture",
+    "title": "Release Pipeline and Operations",
+    "order": 5,
+    "durationMinutes": 27,
+    "summary": "Define release checks, rollback expectations, and team ownership rules.",
+    "resources": [
+      {
+        "title": "Continuous Delivery Principles",
+        "url": "https://martinfowler.com/bliki/ContinuousDelivery.html"
+      }
+    ]
+  },
+  {
+    "id": "pydata-lesson-1",
+    "courseId": "course-python-data",
+    "title": "Notebook Workflow and Data Intake",
+    "order": 1,
+    "durationMinutes": 22,
+    "summary": "Set up reproducible data workflows and load tabular datasets safely.",
+    "resources": [
+      {
+        "title": "Pandas User Guide",
+        "url": "https://pandas.pydata.org/docs/user_guide/index.html"
+      }
+    ]
+  },
+  {
+    "id": "pydata-lesson-2",
+    "courseId": "course-python-data",
+    "title": "Cleaning Data with Pandas",
+    "order": 2,
+    "durationMinutes": 31,
+    "summary": "Handle nulls, inconsistent types, and outliers with robust transforms.",
+    "resources": [
+      {
+        "title": "Pandas Missing Data Guide",
+        "url": "https://pandas.pydata.org/docs/user_guide/missing_data.html"
+      }
+    ]
+  },
+  {
+    "id": "pydata-lesson-3",
+    "courseId": "course-python-data",
+    "title": "Data Visualization and Storytelling",
+    "order": 3,
+    "durationMinutes": 29,
+    "summary": "Choose chart forms that communicate findings for business stakeholders.",
+    "resources": [
+      {
+        "title": "Matplotlib Tutorials",
+        "url": "https://matplotlib.org/stable/tutorials/index.html"
+      }
+    ]
+  },
+  {
+    "id": "pydata-lesson-4",
+    "courseId": "course-python-data",
+    "title": "Feature Engineering Basics",
+    "order": 4,
+    "durationMinutes": 33,
+    "summary": "Create interpretable features and guard against leakage in experiments.",
+    "resources": [
+      {
+        "title": "Scikit-learn Preprocessing",
+        "url": "https://scikit-learn.org/stable/modules/preprocessing.html"
+      }
+    ]
+  },
+  {
+    "id": "pydata-lesson-5",
+    "courseId": "course-python-data",
+    "title": "Presenting Results with Dashboards",
+    "order": 5,
+    "durationMinutes": 26,
+    "summary": "Build concise dashboards and narrative summaries for decision makers.",
+    "resources": [
+      {
+        "title": "Plotly Python Docs",
+        "url": "https://plotly.com/python/"
+      }
+    ]
+  },
+  {
+    "id": "mlprod-lesson-1",
+    "courseId": "course-ml-production",
+    "title": "Problem Framing and Baselines",
+    "order": 1,
+    "durationMinutes": 34,
+    "summary": "Define measurable objectives, baseline models, and acceptable tradeoffs.",
+    "resources": [
+      {
+        "title": "Google ML Rules of Thumb",
+        "url": "https://developers.google.com/machine-learning/guides/rules-of-ml"
+      }
+    ]
+  },
+  {
+    "id": "mlprod-lesson-2",
+    "courseId": "course-ml-production",
+    "title": "Training Pipelines and Reproducibility",
+    "order": 2,
+    "durationMinutes": 45,
+    "summary": "Automate training runs, artifact tracking, and environment parity.",
+    "resources": [
+      {
+        "title": "MLflow Documentation",
+        "url": "https://mlflow.org/docs/latest/index.html"
+      }
+    ]
+  },
+  {
+    "id": "mlprod-lesson-3",
+    "courseId": "course-ml-production",
+    "title": "Evaluation, Monitoring, and Drift",
+    "order": 3,
+    "durationMinutes": 40,
+    "summary": "Track quality in production and detect shifts before user impact grows.",
+    "resources": [
+      {
+        "title": "Model Monitoring Concepts",
+        "url": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning"
+      }
+    ]
+  },
+  {
+    "id": "mlprod-lesson-4",
+    "courseId": "course-ml-production",
+    "title": "Serving Architecture and Observability",
+    "order": 4,
+    "durationMinutes": 39,
+    "summary": "Design model serving layers with latency budgets and clear traces.",
+    "resources": [
+      {
+        "title": "OpenTelemetry Documentation",
+        "url": "https://opentelemetry.io/docs/"
+      }
+    ]
+  },
+  {
+    "id": "mlprod-lesson-5",
+    "courseId": "course-ml-production",
+    "title": "Incident Response and Rollback Playbooks",
+    "order": 5,
+    "durationMinutes": 32,
+    "summary": "Handle model incidents with alert thresholds, rollback paths, and postmortems.",
+    "resources": [
+      {
+        "title": "SRE Workbook",
+        "url": "https://sre.google/workbook/table-of-contents/"
+      }
+    ]
+  },
+  {
+    "id": "figma-lesson-1",
+    "courseId": "course-figma-design",
+    "title": "Research Synthesis and Problem Framing",
+    "order": 1,
+    "durationMinutes": 20,
+    "summary": "Translate user interviews and analytics into clear product hypotheses.",
+    "resources": [
+      {
+        "title": "Jobs to Be Done Overview",
+        "url": "https://www.intercom.com/blog/jobs-to-be-done-framework/"
+      }
+    ]
+  },
+  {
+    "id": "figma-lesson-2",
+    "courseId": "course-figma-design",
+    "title": "Wireframes and User Flows",
+    "order": 2,
+    "durationMinutes": 27,
+    "summary": "Create lightweight wireframes and navigation flows before visual polish.",
+    "resources": [
+      {
+        "title": "Figma Learn",
+        "url": "https://help.figma.com/hc/en-us/categories/360002051613"
+      }
+    ]
+  },
+  {
+    "id": "figma-lesson-3",
+    "courseId": "course-figma-design",
+    "title": "Component Systems and Tokens",
+    "order": 3,
+    "durationMinutes": 34,
+    "summary": "Build scalable component libraries with reusable styles and variants.",
+    "resources": [
+      {
+        "title": "Design Tokens Community Group",
+        "url": "https://design-tokens.github.io/community-group/"
+      }
+    ]
+  },
+  {
+    "id": "figma-lesson-4",
+    "courseId": "course-figma-design",
+    "title": "Prototypes and Usability Testing",
+    "order": 4,
+    "durationMinutes": 31,
+    "summary": "Prototype key interactions and run practical usability feedback sessions.",
+    "resources": [
+      {
+        "title": "Nielsen Norman UX Testing",
+        "url": "https://www.nngroup.com/topic/usability-testing/"
+      }
+    ]
+  },
+  {
+    "id": "figma-lesson-5",
+    "courseId": "course-figma-design",
+    "title": "Engineering Handoff and Delivery",
+    "order": 5,
+    "durationMinutes": 25,
+    "summary": "Package design intent with acceptance criteria and edge-case behavior.",
+    "resources": [
+      {
+        "title": "Figma Dev Mode",
+        "url": "https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode"
+      }
+    ]
+  },
+  {
+    "id": "mkt-lesson-1",
+    "courseId": "course-marketing-playbook",
+    "title": "Channel Strategy and Funnel Basics",
+    "order": 1,
+    "durationMinutes": 19,
+    "summary": "Map acquisition channels to funnel stages and expected conversion ranges.",
+    "resources": [
+      {
+        "title": "AARRR Framework",
+        "url": "https://www.productplan.com/glossary/aarrr-framework/"
+      }
+    ]
+  },
+  {
+    "id": "mkt-lesson-2",
+    "courseId": "course-marketing-playbook",
+    "title": "Campaign Planning and KPI Selection",
+    "order": 2,
+    "durationMinutes": 28,
+    "summary": "Set campaign goals, constraints, and decision thresholds before launch.",
+    "resources": [
+      {
+        "title": "Google Analytics Help Center",
+        "url": "https://support.google.com/analytics"
+      }
+    ]
+  },
+  {
+    "id": "mkt-lesson-3",
+    "courseId": "course-marketing-playbook",
+    "title": "Attribution Models in Practice",
+    "order": 3,
+    "durationMinutes": 30,
+    "summary": "Compare attribution approaches and document assumptions for stakeholders.",
+    "resources": [
+      {
+        "title": "Attribution Model Guide",
+        "url": "https://www.hubspot.com/marketing-attribution"
+      }
+    ]
+  },
+  {
+    "id": "mkt-lesson-4",
+    "courseId": "course-marketing-playbook",
+    "title": "A B Testing and Experiment Review",
+    "order": 4,
+    "durationMinutes": 26,
+    "summary": "Run disciplined experiments and interpret results without overfitting noise.",
+    "resources": [
+      {
+        "title": "Optimizely Experimentation",
+        "url": "https://www.optimizely.com/optimization-glossary/ab-testing/"
+      }
+    ]
+  },
+  {
+    "id": "mkt-lesson-5",
+    "courseId": "course-marketing-playbook",
+    "title": "Reporting for Product and Leadership",
+    "order": 5,
+    "durationMinutes": 24,
+    "summary": "Build reports that connect spend, product impact, and next actions.",
+    "resources": [
+      {
+        "title": "Storytelling with Data",
+        "url": "https://www.storytellingwithdata.com/"
+      }
+    ]
+  },
+  {
+    "id": "flutter-lesson-1",
+    "courseId": "course-flutter-lab",
+    "title": "Flutter Setup and App Skeleton",
+    "order": 1,
+    "durationMinutes": 23,
+    "summary": "Create the project structure and establish consistent UI conventions.",
+    "resources": [
+      {
+        "title": "Flutter Documentation",
+        "url": "https://docs.flutter.dev/"
+      }
+    ]
+  },
+  {
+    "id": "flutter-lesson-2",
+    "courseId": "course-flutter-lab",
+    "title": "State Management and Data Flow",
+    "order": 2,
+    "durationMinutes": 35,
+    "summary": "Manage app state across screens while keeping business logic testable.",
+    "resources": [
+      {
+        "title": "Flutter State Management",
+        "url": "https://docs.flutter.dev/data-and-backend/state-mgmt/intro"
+      }
+    ]
+  },
+  {
+    "id": "flutter-lesson-3",
+    "courseId": "course-flutter-lab",
+    "title": "Networking, Caching, and Offline UX",
+    "order": 3,
+    "durationMinutes": 37,
+    "summary": "Fetch remote data, handle failure states, and improve offline reliability.",
+    "resources": [
+      {
+        "title": "Flutter Networking Cookbook",
+        "url": "https://docs.flutter.dev/cookbook/networking/fetch-data"
+      }
+    ]
+  },
+  {
+    "id": "flutter-lesson-4",
+    "courseId": "course-flutter-lab",
+    "title": "UI Polish and Motion Principles",
+    "order": 4,
+    "durationMinutes": 33,
+    "summary": "Improve hierarchy and perceived performance through refined interactions.",
+    "resources": [
+      {
+        "title": "Material Motion",
+        "url": "https://m3.material.io/foundations/motion/overview"
+      }
+    ]
+  },
+  {
+    "id": "flutter-lesson-5",
+    "courseId": "course-flutter-lab",
+    "title": "Release Process and Monitoring",
+    "order": 5,
+    "durationMinutes": 29,
+    "summary": "Ship app updates with confidence using release checks and telemetry.",
+    "resources": [
+      {
+        "title": "Flutter Deployment",
+        "url": "https://docs.flutter.dev/deployment"
+      }
+    ]
+  },
+  {
+    "id": "startup-lesson-1",
+    "courseId": "course-product-strategy",
+    "title": "Product Positioning and Messaging",
+    "order": 1,
+    "durationMinutes": 18,
+    "summary": "Define a value proposition that differentiates the product clearly.",
+    "resources": [
+      {
+        "title": "Positioning Playbook",
+        "url": "https://www.foundingminds.com/positioning-guide"
+      }
+    ]
+  },
+  {
+    "id": "startup-lesson-2",
+    "courseId": "course-product-strategy",
+    "title": "Customer Interviews and Insight Loops",
+    "order": 2,
+    "durationMinutes": 24,
+    "summary": "Plan repeatable interviews and turn findings into actionable bets.",
+    "resources": [
+      {
+        "title": "Lean Customer Development",
+        "url": "https://www.strategyzer.com/library/testing-business-ideas"
+      }
+    ]
+  },
+  {
+    "id": "startup-lesson-3",
+    "courseId": "course-product-strategy",
+    "title": "North Star Metrics and Guardrails",
+    "order": 3,
+    "durationMinutes": 22,
+    "summary": "Choose leading indicators and healthy guardrails for sustainable growth.",
+    "resources": [
+      {
+        "title": "North Star Metric Guide",
+        "url": "https://amplitude.com/blog/north-star-metric"
+      }
+    ]
+  },
+  {
+    "id": "startup-lesson-4",
+    "courseId": "course-product-strategy",
+    "title": "Roadmap Prioritization Frameworks",
+    "order": 4,
+    "durationMinutes": 21,
+    "summary": "Apply scoring models and communication cadences for roadmap trust.",
+    "resources": [
+      {
+        "title": "RICE Scoring",
+        "url": "https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/"
+      }
+    ]
+  },
+  {
+    "id": "startup-lesson-5",
+    "courseId": "course-product-strategy",
+    "title": "Investor Ready Product Narrative",
+    "order": 5,
+    "durationMinutes": 20,
+    "summary": "Craft a strategic narrative that ties traction, roadmap, and market opportunity.",
+    "resources": [
+      {
+        "title": "Pitch Deck Patterns",
+        "url": "https://www.ycombinator.com/library/2u-how-to-build-your-seed-round-pitch-deck"
+      }
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "cat-web",
+    "name": "Web Development",
+    "description": "Build full-stack web products with modern frontend and API patterns."
+  },
+  {
+    "id": "cat-data",
+    "name": "Data Science",
+    "description": "Learn analysis, experimentation, and machine learning workflows."
+  },
+  {
+    "id": "cat-design",
+    "name": "Design",
+    "description": "Design polished interfaces and practical user experiences."
+  },
+  {
+    "id": "cat-business",
+    "name": "Business",
+    "description": "Apply growth, strategy, and product decision frameworks."
+  },
+  {
+    "id": "cat-mobile",
+    "name": "Mobile Development",
+    "description": "Ship mobile apps with responsive interfaces and performance in mind."
+  }
+]

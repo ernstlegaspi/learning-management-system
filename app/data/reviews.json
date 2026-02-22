@@ -1,0 +1,130 @@
+[
+  {
+    "id": "review-1",
+    "courseId": "course-nuxt",
+    "learnerName": "Jordan H",
+    "rating": 5,
+    "comment": "Clear explanations and a strong balance between concepts and hands-on work.",
+    "createdAt": "2025-11-18"
+  },
+  {
+    "id": "review-2",
+    "courseId": "course-nuxt",
+    "learnerName": "Priya K",
+    "rating": 4.8,
+    "comment": "Loved the component architecture and state management sections.",
+    "createdAt": "2025-12-03"
+  },
+  {
+    "id": "review-3",
+    "courseId": "course-ts-architecture",
+    "learnerName": "Caleb T",
+    "rating": 4.7,
+    "comment": "The module boundary framework helped my team reduce regressions fast.",
+    "createdAt": "2025-09-11"
+  },
+  {
+    "id": "review-4",
+    "courseId": "course-ts-architecture",
+    "learnerName": "Nina F",
+    "rating": 4.6,
+    "comment": "Great practical checklists for reviews and release readiness.",
+    "createdAt": "2025-12-21"
+  },
+  {
+    "id": "review-5",
+    "courseId": "course-python-data",
+    "learnerName": "Mateo R",
+    "rating": 4.8,
+    "comment": "Excellent examples and the free price made it easy to recommend.",
+    "createdAt": "2025-10-02"
+  },
+  {
+    "id": "review-6",
+    "courseId": "course-python-data",
+    "learnerName": "Lena W",
+    "rating": 4.5,
+    "comment": "Very approachable for beginners moving from spreadsheets.",
+    "createdAt": "2025-11-09"
+  },
+  {
+    "id": "review-7",
+    "courseId": "course-ml-production",
+    "learnerName": "Arman P",
+    "rating": 5,
+    "comment": "Rare to find practical model operations coverage at this depth.",
+    "createdAt": "2025-08-17"
+  },
+  {
+    "id": "review-8",
+    "courseId": "course-ml-production",
+    "learnerName": "Dana S",
+    "rating": 4.9,
+    "comment": "Incident response and drift examples were directly usable at work.",
+    "createdAt": "2025-10-28"
+  },
+  {
+    "id": "review-9",
+    "courseId": "course-figma-design",
+    "learnerName": "Riley B",
+    "rating": 4.6,
+    "comment": "Solid design-system lessons with useful handoff patterns.",
+    "createdAt": "2025-09-29"
+  },
+  {
+    "id": "review-10",
+    "courseId": "course-figma-design",
+    "learnerName": "Elliot N",
+    "rating": 4.4,
+    "comment": "Great pacing and practical examples for product teams.",
+    "createdAt": "2025-12-05"
+  },
+  {
+    "id": "review-11",
+    "courseId": "course-marketing-playbook",
+    "learnerName": "Sofia G",
+    "rating": 4.5,
+    "comment": "Strong KPI and reporting frameworks that are easy to adopt.",
+    "createdAt": "2025-07-14"
+  },
+  {
+    "id": "review-12",
+    "courseId": "course-marketing-playbook",
+    "learnerName": "Victor L",
+    "rating": 4.3,
+    "comment": "Useful campaign planning templates and clean examples.",
+    "createdAt": "2025-11-24"
+  },
+  {
+    "id": "review-13",
+    "courseId": "course-flutter-lab",
+    "learnerName": "Keisha M",
+    "rating": 4.8,
+    "comment": "Exactly what I needed to structure a real Flutter app codebase.",
+    "createdAt": "2025-10-06"
+  },
+  {
+    "id": "review-14",
+    "courseId": "course-flutter-lab",
+    "learnerName": "Haruto A",
+    "rating": 4.6,
+    "comment": "The release pipeline section saved our team a lot of time.",
+    "createdAt": "2025-11-30"
+  },
+  {
+    "id": "review-15",
+    "courseId": "course-product-strategy",
+    "learnerName": "Mina C",
+    "rating": 4.2,
+    "comment": "Helpful for aligning roadmap priorities with growth targets.",
+    "createdAt": "2025-09-03"
+  },
+  {
+    "id": "review-16",
+    "courseId": "course-product-strategy",
+    "learnerName": "Derek J",
+    "rating": 4.3,
+    "comment": "Crisp strategy exercises for early-stage product teams.",
+    "createdAt": "2025-12-12"
+  }
+]

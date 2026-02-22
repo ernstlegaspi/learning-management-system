@@ -1,0 +1,56 @@
+[
+  {
+    "id": "inst-sarah",
+    "name": "Sarah Patel",
+    "title": "Senior Frontend Engineer at Polaris Labs",
+    "bio": "Sarah has led Nuxt and Vue platform teams for global SaaS products and mentors developers moving into frontend architecture roles.",
+    "rating": 4.9,
+    "totalStudents": 38600,
+    "totalCourses": 6
+  },
+  {
+    "id": "inst-omar",
+    "name": "Omar Rahman",
+    "title": "Staff Engineer and Platform Architect",
+    "bio": "Omar focuses on TypeScript-first systems, clear boundaries between product modules, and practical reliability techniques for fast teams.",
+    "rating": 4.8,
+    "totalStudents": 29100,
+    "totalCourses": 4
+  },
+  {
+    "id": "inst-jia",
+    "name": "Jia Chen",
+    "title": "Machine Learning Lead at Northstar Health",
+    "bio": "Jia teaches data analysis and ML deployment with a focus on evaluation, governance, and production-grade model operations.",
+    "rating": 4.9,
+    "totalStudents": 41700,
+    "totalCourses": 7
+  },
+  {
+    "id": "inst-ana",
+    "name": "Ana Moreno",
+    "title": "Principal Product Designer",
+    "bio": "Ana has designed product experiences for fintech and edtech teams, specializing in scalable design systems and collaboration rituals.",
+    "rating": 4.7,
+    "totalStudents": 17800,
+    "totalCourses": 3
+  },
+  {
+    "id": "inst-liam",
+    "name": "Liam Brooks",
+    "title": "Growth and Product Strategy Advisor",
+    "bio": "Liam helps startup teams connect product decisions with measurable business outcomes and cleaner communication with stakeholders.",
+    "rating": 4.6,
+    "totalStudents": 22400,
+    "totalCourses": 5
+  },
+  {
+    "id": "inst-maya",
+    "name": "Maya Srinivasan",
+    "title": "Mobile Engineering Manager",
+    "bio": "Maya leads Flutter teams shipping consumer apps and teaches maintainable architecture and delivery pipelines for mobile squads.",
+    "rating": 4.8,
+    "totalStudents": 26300,
+    "totalCourses": 4
+  }
+]
